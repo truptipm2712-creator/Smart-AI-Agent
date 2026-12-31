@@ -1,0 +1,19 @@
+SMART AI AGENT - SAMPLE KNOWLEDGE BASE
+
+Project purpose:
+This project is a beginner-friendly AI assistant built with Python, Streamlit and Google's Gemini API.
+
+Features:
+- General question answering
+- Study explanations
+- Text summarization
+- Project planning
+- Simple knowledge-base question answering
+
+How to run:
+1. Install packages from requirements.txt.
+2. Add GEMINI_API_KEY to Streamlit secrets.
+3. Run: streamlit run app.py
+
+Important:
+Never upload API keys or passwords to GitHub.
