@@ -34,3 +34,6 @@ Trupti More
 Project Type
 
 Generative AI | Python | AI Assistant
+## Project Screenshot
+
+![Smart AI Agent](smart-ai-agent-demo.png)
