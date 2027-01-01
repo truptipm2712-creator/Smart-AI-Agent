@@ -10,6 +10,23 @@ A beginner-friendly AI agent built with Python, Streamlit and the Google Gemini 
 - Simple knowledge-base Q&A
 - Session conversation history
 
+🚀 Live Demo
+
+Try the application here:
+
+"Smart AI Agent – Live App" (https://aq5u4.streamlit.app/)
+
+🛠️ Technologies Used
+
+- Python
+- Streamlit
+- Google Gemini API
+- Generative AI
+
+👩‍💻 Project Purpose
+
+An AI-powered assistant designed to help users with studying, research, summarization and planning.
+
 ## Tech stack
 Python, Streamlit, Google Gen AI SDK, Gemini API
 
