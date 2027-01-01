@@ -20,7 +20,7 @@ Technologies Used
 
 Live Demo
 
-"Open Smart AI Agent" (PASTE_YOUR_STREAMLIT_APP_LINK_HERE)
+"Open Smart AI Agent" (https://smart-ai-agent-7fy4harh7abbynmozaq5u4.streamlit.app/)
 
 Installation
 
